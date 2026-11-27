@@ -219,5 +219,8 @@
       "light": "#F6F7FA",
       "dark": "#221C35"
     }
+  },
+  "fonts": {
+    "family": "Source Sans Pro"
   }
 }
