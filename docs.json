@@ -3,11 +3,14 @@
   "theme": "luma",
   "name": "Peekator",
   "colors": {
-    "primary": "#6366F1",
-    "light": "#818CF8",
-    "dark": "#4F46E5"
+    "primary": "#34B78F",
+    "light": "#98DBCE",
+    "dark": "#221C35"
   },
-  "favicon": "/favicon.svg",
+  "favicon": {
+    "light": "/images/Logo.jpeg",
+    "dark": "/images/Logo.jpeg"
+  },
   "navigation": {
     "pages": [
       {
@@ -206,5 +209,15 @@
         "href": "mailto:support@peekator.com"
       }
     ]
+  },
+  "description": "Learn how to use Peekator to build surveys, run AI interviews, analyse responses, and create reports.",
+  "icons": {
+    "library": "fontawesome"
+  },
+  "background": {
+    "color": {
+      "light": "#F6F7FA",
+      "dark": "#221C35"
+    }
   }
 }
