@@ -227,5 +227,19 @@
     "body": {
       "family": "Source Sans Pro"
     }
+  },
+  "footer": {
+    "socials": {
+      "linkedin": "https://linkedin.com/company/peekator",
+      "facebook": "https://facebook.com/peekator",
+      "website": "https://www.peekator.com/",
+      "youtube": "https://youtube.com/@peekator_platform",
+      "instagram": "https://instagram.com/peekator"
+    }
+  },
+  "thumbnails": {
+    "fonts": {
+      "family": "Source Sans Pro"
+    }
   }
 }
