@@ -221,6 +221,11 @@
     }
   },
   "fonts": {
-    "family": "Source Sans Pro"
+    "heading": {
+      "family": "Source Sans Pro"
+    },
+    "body": {
+      "family": "Source Sans Pro"
+    }
   }
 }
