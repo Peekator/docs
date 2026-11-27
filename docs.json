@@ -220,15 +220,6 @@
       "dark": "#221C35"
     }
   },
-  "fonts": {
-    "heading": {
-      "family": "Source Sans Pro",
-      "weight": 700
-    },
-    "body": {
-      "family": "Source Sans Pro"
-    }
-  },
   "footer": {
     "socials": {
       "linkedin": "https://linkedin.com/company/peekator",
