@@ -225,7 +225,8 @@
       "family": "Source Sans Pro"
     },
     "body": {
-      "family": "Source Sans Pro"
+      "family": "Source Sans Pro",
+      "weight": 700
     }
   },
   "footer": {
