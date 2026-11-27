@@ -221,12 +221,7 @@
     }
   },
   "fonts": {
-    "heading": {
-      "family": "Source Sans Pro"
-    },
-    "body": {
-      "family": "Source Sans Pro"
-    }
+    "family": "Source Sans Pro"
   },
   "footer": {
     "socials": {
