@@ -222,7 +222,8 @@
   },
   "fonts": {
     "heading": {
-      "family": "Source Sans Pro"
+      "family": "Source Sans Pro",
+      "weight": 700
     },
     "body": {
       "family": "Source Sans Pro"
