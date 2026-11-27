@@ -1,120 +1,168 @@
 ---
 title: "Interview topic"
 sidebarTitle: "Interview Topic"
-description: "An Interview topic adds an AI-led conversation to your survey. The AI asks follow-up questions based on the goals you set, so it can explore respondents’ views in more depth. You can add multiple interview topics to the same survey. Each topic has its own title, goals, tone and time limit."
+description: "Use an Interview topic to add an AI-led conversation to your survey. Instead of following a fixed list of questions, the AI works through your research goals and adapts its follow-up questions to what each respondent says."
 ---
+
+An Interview topic can contain three types of steps: **research goals**, **information**, and **screenouts**. You can also add images, apply conditions, and include multiple Interview topics in the same survey.
 
 ## When to use an Interview topic
 
 Use an Interview topic when you want to understand the reasons behind respondents’ answers, not just what they selected.
 
-For example, use separate topics to explore:
+For example, you could use separate topics to explore:
 
-- first impressions of a product;
-- barriers to using a service;
-- reactions to a campaign; and
-- ideas for improvement.
+- First impressions of a product.
+- Barriers to using a service.
+- Reactions to a campaign.
+- Ideas for improvement.
 
 ## Add an Interview topic
 
 1. In the questionnaire builder, select **Add questions**.
 2. Choose **Interview topic**.
 3. Enter a clear topic title.
-4. Add the goals the AI should cover during the conversation.
-5. Configure the tone and time limit.
-6. Save the question.
+4. Add the steps you want the AI to follow.
+5. Configure the tone and any other settings.
+6. Select **Save question**.
 
-<Note>
-  Add another Interview topic whenever you want the AI to explore a separate subject. Keep each topic focused so the conversation remains natural and useful.
-</Note>
+You can add another Interview topic whenever you want to explore a separate subject. Keeping each topic focused helps make the conversation easier to follow.
 
-## Set interview goals
+## Add steps
 
-Goals tell the AI what it should learn during the interview. Add between three and ten goals for each topic.
+Each Interview topic is made up of steps, which are followed in the order you set. Select **Add Step** and choose the type you want to add.
 
-Select **Add goal** to write them manually.
+| Step type | What it does | Example |
+| :-- | :-- | :-- |
+| **Research goal** | Tells the AI what it should learn from the respondent. The AI asks questions and follow-ups to explore the goal. | Understand what the respondent liked and disliked about the service. |
+| **Information** | Provides the exact text you want the AI to read to the respondent at that point in the interview. | “Thank you for sharing your experience. Next, I’ll show you a new product concept.” |
+| **Screenout** | Check whether the respondent meets a requirement before continuing. | Screenout the respondent if they don't work from home. |
 
-You can also use **Goals helper**:
+You can combine these step types within the same topic. For example, you might begin with an information step, then add several research goals.
 
-1. Describe what you want to learn in a few sentences.
-2. Select **AI generate goals**.
-3. Review and edit the suggested goals before saving.
+## Write research goals
 
-Write specific, open-ended goals. For example:
+Research goals tell the AI what you want to understand—not necessarily the exact question it should ask. The AI uses the goal to guide the conversation and decide which follow-up questions are relevant.
 
-- Understand what respondents liked most about the new service.
+Add between **three and ten research goals** per topic. Select **Add Step**, then choose **Research goal**.
+
+Write clear, focused goals, for example:
+
+- Understand what the respondent liked most about the service.
 - Explore the reasons behind any frustration or confusion.
 - Identify improvements that would make the experience more useful.
+
+You can also use the **Research goals helper** to generate a starting point:
+
+1. Describe what you want to learn in a few sentences.
+2. Select **AI generate research goals**.
+3. Review and edit the suggested goals before saving.
+
+<Tip>
+  Focus each goal on what you want to learn. The AI can then phrase questions naturally and ask follow-ups based on the respondent’s answer.
+</Tip>
+
+## Add conditions
+
+You can use conditions at different levels, depending on what you want to control.
+
+### Condition an entire Interview topic
+
+Use **Add conditional rule** at the top of the Interview topic when the whole topic should only be shown to a particular group.
+
+For example, you might only show a topic about working from home to respondents who said they work from home in an earlier survey question.
+
+If the condition isn’t met, the entire topic is skipped.
+
+### Condition an individual step
+
+Use a step condition when the topic is relevant to the respondent, but a particular step should only be covered in certain circumstances.
+
+For example, in a topic about working arrangements, you could add a step that is only asked if the respondent mentions working from home.
+
+To add a step condition:
+
+1. Enable **Conditional rule on step** in the Interview topic settings.
+2. Select the arrow beside the step you want to condition.
+3. Choose whether to **Ask only** or **Skip**, and describe the condition.
+4. Select **Confirm**.
+
+When conditioning a research goal, the goal and its associated image are skipped if the condition isn’t met. A separate information step is not automatically skipped with it, so check any related steps as well.
+
+### Include “if” logic within a research goal
+
+You can also include conditional instructions in the goal itself to guide the AI’s follow-up questions.
+
+For example:
+
+> Understand how the respondent evaluates the service. **If they mention price**, explore whether they consider it good value and why.
+
+In this example, the AI explores the overall service with everyone who reaches the goal, but only follows up on price if the respondent mentions it.
+
+**In short:**
+
+- Use a **topic condition** to control whether the respondent enters the interview topic.
+- Use a **step condition** to control whether the AI covers a specific step.
+- Use **“if” instructions within a goal** to guide the AI’s follow-up within that goal.
+
+For more information about conditions based on earlier survey answers, see [Logic and branching.](/questionnaire/logic-and-branching)
+
+## Add images to a step
+
+You can add an image for the AI to show during the interview—for example, a product concept, advertisement, or packaging design.
+
+1. Enable **Insert image in step** in the Interview topic settings.
+2. Select the image icon beside the relevant step.
+3. Add the image and include a clear instruction in the step about what you want the AI to explore.
+
+For example:
+
+> Show the product packaging and explore the respondent’s first impressions. Ask what stands out and why.
+
+Preview the interview to check that the image appears at the intended point and that the AI’s questions fit the material.
 
 ## Configure the interview
 
 In **Settings**, choose how the AI conducts the conversation:
 
-<table>
-  <colgroup>
-    <col width="139" />
-    <col width="455" />
-  </colgroup>
-  <thead>
-    <tr>
-      <th>Setting</th>
-      <th>Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>**Tone**</td>
-      <td>Sets the AI’s interview style: **Professional** or **Casual**.</td>
-    </tr>
-    <tr>
-      <td>**Time limit**</td>
-      <td>Limits how long the AI can spend on the topic. Turn it on, then enter the number of minutes.</td>
-    </tr>
-  </tbody>
-</table>
+| Setting | Description |
+| :-- | :-- |
+| **Tone** | Choose a **Professional** or **Casual** interview style. |
+| **Time limit** | Set a time limit to help keep the interview from running indefinitely. |
+| **Insert image in step** | Add an image to a step for the AI to show during the interview. |
+| **Conditional rule on step** | Add conditions that determine whether individual steps are covered. |
 
-<Tip>
-  Use a time limit to keep the overall survey length manageable, especially when you include several Interview topics.
-</Tip>
+Consider the total survey length when setting a time limit, especially if you include several Interview topics.
 
-## Conditions and piping
+## What respondents experience
 
-You can add a condition to an Interview topic to control whether it is shown, based on an earlier answer.
+Respondents take part in a conversation with the AI. The AI works through the steps in order and adapts its questions and follow-ups to the respondent’s answers.
 
-Use **Add conditional rule** to define the condition. If it is not met, the topic is skipped.
-
-Each Interview topic can have its own condition. This lets you run different follow-up conversations for different respondent groups.
-
-You can also select **Pipe answers** to give the AI context from earlier survey responses, so it can ask more relevant follow-up questions.
-
-For more information, see [Logic and branching](/questionnaire/logic-and-branching).
-
-## What respondents see
-
-Respondents take part in a natural conversation with the AI. The AI adapts its follow-up questions to the respondent’s answers while working through the goals you set.
-
-Each topic starts a focused discussion. If your survey has multiple Interview topics, respondents complete each topic in turn.
+If the survey contains multiple Interview topics, respondents complete the topics that apply to them. Conditions can determine which topics or individual steps are included.
 
 ## Results in reporting
 
-Results include an **AI generated summary** for every respondent’s interview.
+Results include an **AI-generated summary** for each respondent’s interview.
 
-The summary gives a quick overview of what the respondent discussed. Select the response icon beside a summary to open the full interview response.
+The summary provides a quick overview of what the respondent discussed. Select the response icon beside a summary to open the full interview response.
 
-You can also use AI auto-coding in the same way as for other open-ended responses to group answers into themes and analyse them at scale.
+You can also use AI auto-coding, as with other open-ended responses, to group answers into themes and analyse them at scale.
 
 ## Example use case
 
-A transport provider first asks respondents to rate a recent journey. It then adds two Interview topics:
+A transport provider first asks respondents to rate a recent journey. It then adds an Interview topic called **Journey experience**, with the following steps:
 
-1. **Journey experience** — to understand what worked well and what caused frustration.
-2. **Future improvements** — to explore which changes would make respondents more likely to use the service again.
+1. **Information:** “Thank you for joining us. First, I’d like to hear about your recent journey.”
+2. **Research goal:** Understand what worked well and what caused frustration.
+3. **Research goal with “if” logic:** Explore the value of the journey. If the respondent mentions the ticket price, ask how it influenced their overall experience.
+4. **Research goal with an image:** Show a proposed ticket design and explore first impressions.
+5. **Conditional research goal:** If the respondent mentions using a mobile ticket, explore their experience with it.
 
-The first topic can use the rating as context, while the second focuses on practical suggestions.
+The provider could also add a separate **Future improvements** topic to explore which changes would make respondents more likely to use the service again.
 
 ## Related guides
 
 - [Open-end question](/questionnaire/open-end)
 - [Conversational AI question](/questionnaire/conversational-ai)
 - [Logic and branching](/questionnaire/logic-and-branching)
-- [AI auto-coding](/ai-analysis/auto-coding)
+- [AI auto-coding](/ai-auto-coding)

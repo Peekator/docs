@@ -1,0 +1,132 @@
+---
+title: "Crosstabs"
+sidebarTitle: "Crosstabs"
+description: "Crosstabs let you compare answers across questions and respondent groups in a table.\nFor example, compare employment status across age groups to see how the results differ by age."
+---
+
+## Open Crosstabs
+
+1. Open the survey you want to analyse.
+2. Select **Reporting → Cross Tabs**.
+3. Choose an existing crosstab from **Select Cross Tab** and click **Open**, or click **New** to create one.
+
+## Create a crosstab
+
+1. Under **Rows**, open **Select questions** and choose the questions to display down the left side.
+2. Use the adjacent **Select answers** dropdown to choose which answers to include.
+3. Under **Columns**, choose the questions to display across the top.
+4. Use the adjacent answer dropdown to choose which answers to include.
+
+You can select multiple questions for rows and columns.
+
+_For example, select Age and Gender for rows, then Employment status for columns to view both demographic breakdowns in one table._
+
+The table appears once questions and answers have been selected for both rows and columns.
+
+## Read the table
+
+Each cell shows the results for respondents who selected both the row answer and the column answer.
+
+_For example, the cell where “25–34” meets “Full-time employee” represents respondents aged 25–34 who work full time._
+
+Use **View options** to choose which values appear in each cell.
+
+<table>
+  <colgroup>
+    <col width="263" />
+    <col width="441" />
+  </colgroup>
+  <thead>
+    <tr>
+      <th>Option</th>
+      <th>What it shows</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>**Count**</td>
+      <td>The number of respondents represented by the cell.</td>
+    </tr>
+    <tr>
+      <td>**Row Percentage**</td>
+      <td>The cell’s percentage of its row, calculated using the selected answers.</td>
+    </tr>
+    <tr>
+      <td>**Row Percentage (Unfiltered)**</td>
+      <td>The cell’s percentage of its row, calculated using all answers, including those not selected for display.</td>
+    </tr>
+    <tr>
+      <td>**Column Percentage**</td>
+      <td>The cell’s percentage of its column, calculated using the selected answers.</td>
+    </tr>
+    <tr>
+      <td>**Column Percentage (Unfiltered)**</td>
+      <td>The cell’s percentage of its column, calculated using all answers, including those not selected for display.</td>
+    </tr>
+  </tbody>
+</table>
+
+You can display several measures at the same time. Row percentages appear in green and column percentages in blue.
+
+### Row or column percentage?
+
+If **Age** is in rows and **Employment status** is in columns:
+
+- **Row Percentage** answers: “Of respondents aged 25–34, what percentage work full time?”
+- **Column Percentage** answers: “Of respondents who work full time, what percentage are aged 25–34?”
+
+### Selected answers or unfiltered percentages?
+
+The standard percentages use only the answers selected for the table. The **Unfiltered** options keep all answers in the calculation, even when some are hidden.
+
+_For example, if you display only “Full-time employee” and “Part-time employee”, Row Percentage shows the split between those selected answers. Row Percentage (Unfiltered) calculates each against all employment-status answers for that age group._
+
+## Use the heatmap
+
+The heatmap shades cells to make higher and lower values easier to spot.
+
+1. Open **View options**.
+2. Enable **Heatmap Cells**.
+3. Open the **Heatmap** dropdown.
+4. Choose the measure to use for shading, such as **Count**, **Row Percentage** or **Column Percentage**.
+
+Higher values receive stronger shading.
+
+<Note>
+  Heatmap shading helps you spot patterns. It does not, by itself, indicate statistical significance.
+</Note>
+
+## Manage crosstabs
+
+### Switch between crosstabs
+
+Use the dropdown at the top left of the crosstab panel to select another crosstab.
+
+### Rename a crosstab
+
+1. Open the crosstab you want to rename.
+2. Click the **three-dot menu** beside its name.
+3. Select **Rename** and enter the new name.
+
+Use a descriptive name, such as _Employment status by age and gender_, to make it easier to find later.
+
+### Create another crosstab
+
+Click **New** to create another table for the survey.
+
+### Delete a crosstab
+
+Open the **three-dot menu** beside the crosstab name and select **Delete**.
+
+## Export a crosstab
+
+1. Open the crosstab you want to export.
+2. Check the selected questions, answers and display options.
+3. Click **Export** in the top-right corner of the crosstab panel.
+
+## Related guides
+
+- [**Dashboard overview**](/dashboard/overview)
+- [**Filters**](/analytics/filters-and-segments)
+- [**Exports**](/untitled-page-3)
+- [**Chat with your data**](/ai-analysis-chat-with-data)

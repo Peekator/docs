@@ -168,26 +168,29 @@
         ]
       },
       {
-        "tab": "Analyse ✅",
-        "groups": [
+        "tab": "Analyse",
+        "pages": [
           {
             "group": "Dashboard",
             "icon": "chart-bar",
             "pages": [
-              "analytics/overview",
-              "analytics/filters-and-segments"
+              "dashboard/overview",
+              "analytics/filters-and-segments",
+              "analytics/share-dashboard-link"
             ]
           },
-          {
-            "group": "Exports",
-            "icon": "table-columns",
-            "pages": []
-          },
+          "crosstabs",
           {
             "group": "AI Analysis",
             "icon": "sparkles",
-            "pages": []
-          }
+            "pages": [
+              "ai-analysis",
+              "ai-analysis-chat-with-data",
+              "best-practices",
+              "ai-auto-coding"
+            ]
+          },
+          "untitled-page-3"
         ]
       }
     ]
