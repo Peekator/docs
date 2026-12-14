@@ -41,26 +41,26 @@ Select **Connect Panel** when you want to use an external panel provider.
 2. Select **Add panel provider**.
 3. Search for and select your provider from the list.
 4. Select **Next Step**.
-5. Enter the outcome IDs supplied by the panel provider.
+5. Paste the full redirect URL supplied by your panel provider into each matching outcome field.
 6. Select **Save and Connect provider**.
 7. Select **Save changes** on the Distribution page.
 8. Select **Review and Launch** when the survey is ready.
 
 You can add more than one provider if needed.
 
-### Add provider outcome IDs
+### Add redirect URLs
 
-The panel provider supplies an ID for each respondent outcome. Enter these in the matching fields:
+Your panel provider supplies a redirect URL for each outcome. Match each URL to the outcome below:
 
 | Field | Use |
 | :-- | :-- |
-| **Success ID** | Sent when a respondent completes the survey successfully. |
-| **Screenout ID** | Sent when a respondent does not meet the survey eligibility criteria. |
-| **Quota full ID** | Sent when the relevant quota has already been filled. |
-| **Quality control fail ID** | Sent when a respondent fails a quality-control check. |
+| **Success Link** | Sent when a respondent completes the survey successfully. |
+| **Screenout Link** | Sent when a respondent does not meet the survey eligibility criteria. |
+| **Quota full Link** | Sent when the relevant quota has already been filled. |
+| **Quality control fail ID Link** | Sent when a respondent fails a quality-control check. |
 
 <Note>
-  Use the Quality control fail ID for respondents who fail quality checks. This lets the panel provider record the outcome as a quality failure rather than a standard screenout.
+  Use the quality control fail URL for respondents who fail quality checks. This lets the panel provider record the outcome as a quality failure rather than a standard screenout.
 </Note>
 
 ## Before you launch
@@ -71,7 +71,7 @@ Check that:
 - the market and target audience are clear;
 - all required quotas and screeners have been set up;
 - the correct external provider is connected, where applicable; and
-- the provider outcome IDs have been entered correctly.
+- each redirect URL has been tested and leads to the correct destination.
 
 ## Related pages
 
